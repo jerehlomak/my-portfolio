@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Global Grocery online store with a fresh produce banner, product cards and a shopping cart">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d3f4e2"/><stop offset="1" stop-color="#84dcb2"/></linearGradient>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3ecf8e"/><stop offset="1" stop-color="#16a06a"/></linearGradient>
+    <radialGradient id="apple" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ff8fb7"/><stop offset="1" stop-color="#ff3d86"/></radialGradient>
+    <radialGradient id="orange" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffc46b"/><stop offset="1" stop-color="#ff8a1f"/></radialGradient>
+    <radialGradient id="avo" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#9be08a"/><stop offset="1" stop-color="#3a9b3f"/></radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#0b2230" flood-opacity=".3"/></filter>
+    <clipPath id="win"><rect width="600" height="340" rx="16"/></clipPath>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="730" cy="30" r="140" fill="#fff" opacity=".3"/>
+  <circle cx="30" cy="430" r="150" fill="#3ecf8e" opacity=".3"/>
+
+  <g font-family="Inter,'Segoe UI',Arial,sans-serif">
+    <g transform="translate(40 46)" filter="url(#sh)"><rect width="600" height="340" rx="16" fill="#fff"/></g>
+    <g transform="translate(40 46)">
+      <g clip-path="url(#win)">
+        <rect width="600" height="340" fill="#fff"/>
+        <rect width="600" height="26" fill="#f1f5f9"/>
+        <circle cx="16" cy="13" r="4" fill="#ff5f57"/><circle cx="30" cy="13" r="4" fill="#febc2e"/><circle cx="44" cy="13" r="4" fill="#28c840"/>
+        <rect x="200" y="6" width="200" height="14" rx="7" fill="#fff"/><text x="300" y="16" font-size="7" fill="#64748b" text-anchor="middle">globalgrocery.com</text>
+
+        <circle cx="30" cy="48" r="9" fill="#3ecf8e"/><path d="M26 49c2-6 6-7 9-7-1 5-3 8-9 7Z" fill="#fff"/>
+        <text x="45" y="52" font-size="11" font-weight="800" fill="#0b2230">Global<tspan fill="#16a06a">Grocery</tspan></text>
+        <rect x="170" y="38" width="250" height="20" rx="10" fill="#f1f5f9"/><text x="184" y="51" font-size="7.5" fill="#94a3b8">Search fruits, vegetables, dairy...</text>
+        <circle cx="520" cy="48" r="11" fill="#f1f5f9"/><path d="M514 44h2l2 8h7l2-6h-10" stroke="#0b2230" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="528" cy="40" r="6" fill="#ff3d86"/><text x="528" y="42.5" font-size="6.5" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+        <circle cx="560" cy="48" r="11" fill="#0b2230"/><text x="560" y="51" font-size="8" font-weight="700" fill="#ffd23f" text-anchor="middle">JL</text>
+
+        <rect x="22" y="72" width="556" height="124" rx="18" fill="url(#hero)"/>
+        <text x="44" y="108" font-size="19" font-weight="800" fill="#fff">Fresh groceries,</text>
+        <text x="44" y="130" font-size="19" font-weight="800" fill="#fff">delivered in 30 minutes</text>
+        <text x="44" y="148" font-size="8" fill="#fff" opacity=".85">Hand-picked produce from local farms, straight to your door.</text>
+        <rect x="44" y="160" width="76" height="22" rx="11" fill="#ffd23f"/><text x="82" y="174" font-size="9" font-weight="800" fill="#0b2230" text-anchor="middle">Shop now</text>
+        <circle cx="420" cy="136" r="40" fill="url(#apple)"/><path d="M420 98c2-8 8-12 16-12-1 8-7 12-16 12Z" fill="#fff" opacity=".9"/>
+        <circle cx="486" cy="150" r="34" fill="url(#orange)"/>
+        <ellipse cx="534" cy="122" rx="24" ry="32" fill="url(#avo)" transform="rotate(18 534 122)"/><ellipse cx="534" cy="128" rx="9" ry="11" fill="#d4f0a8" transform="rotate(18 534 128)"/>
+
+        <g font-size="8" font-weight="700" text-anchor="middle">
+          <rect x="22" y="208" width="52" height="18" rx="9" fill="#0b2230"/><text x="48" y="220" fill="#fff">Fruits</text>
+          <rect x="82" y="208" width="52" height="18" rx="9" fill="#f1f5f9"/><text x="108" y="220" fill="#475569">Veg</text>
+          <rect x="142" y="208" width="52" height="18" rx="9" fill="#f1f5f9"/><text x="168" y="220" fill="#475569">Dairy</text>
+          <rect x="202" y="208" width="52" height="18" rx="9" fill="#f1f5f9"/><text x="228" y="220" fill="#475569">Bakery</text>
+        </g>
+
+        <g>
+          <rect x="22" y="238" width="128" height="92" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+          <circle cx="86" cy="270" r="20" fill="url(#apple)"/><text x="34" y="306" font-size="8.5" font-weight="700" fill="#0b2230">Red apples</text><text x="34" y="320" font-size="8" fill="#16a06a" font-weight="700">$2.40 / kg</text>
+          <circle cx="130" cy="314" r="9" fill="#0b2230"/><path d="M130 310v8m-4-4h8" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+
+          <rect x="160" y="238" width="128" height="92" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+          <circle cx="224" cy="270" r="20" fill="url(#orange)"/><text x="172" y="306" font-size="8.5" font-weight="700" fill="#0b2230">Sweet oranges</text><text x="172" y="320" font-size="8" fill="#16a06a" font-weight="700">$3.10 / kg</text>
+          <circle cx="268" cy="314" r="9" fill="#0b2230"/><path d="M268 310v8m-4-4h8" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+
+          <rect x="298" y="238" width="128" height="92" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+          <ellipse cx="362" cy="270" rx="15" ry="21" fill="url(#avo)" transform="rotate(18 362 270)"/><text x="310" y="306" font-size="8.5" font-weight="700" fill="#0b2230">Ripe avocados</text><text x="310" y="320" font-size="8" fill="#16a06a" font-weight="700">$2.40 / 2 pcs</text>
+          <circle cx="406" cy="314" r="9" fill="#0b2230"/><path d="M406 310v8m-4-4h8" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+
+          <rect x="436" y="238" width="142" height="92" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+          <circle cx="507" cy="270" r="20" fill="#ffd23f"/><text x="448" y="306" font-size="8.5" font-weight="700" fill="#0b2230">Free-range eggs</text><text x="448" y="320" font-size="8" fill="#16a06a" font-weight="700">$4.20 / dozen</text>
+          <circle cx="558" cy="314" r="9" fill="#0b2230"/><path d="M558 310v8m-4-4h8" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+
+    <g transform="translate(582 214)" filter="url(#sh)">
+      <rect width="190" height="170" rx="20" fill="#fff"/>
+      <text x="16" y="26" font-size="10" font-weight="800" fill="#0b2230">Your cart (3)</text>
+      <circle cx="30" cy="52" r="10" fill="url(#avo)"/><text x="48" y="50" font-size="7.5" font-weight="700" fill="#0b2230">Ripe avocados x2</text><text x="48" y="60" font-size="6.5" fill="#64748b">2 pcs</text><text x="174" y="55" font-size="8" font-weight="700" fill="#0b2230" text-anchor="end">$4.80</text>
+      <circle cx="30" cy="80" r="10" fill="url(#orange)"/><text x="48" y="78" font-size="7.5" font-weight="700" fill="#0b2230">Sweet oranges</text><text x="48" y="88" font-size="6.5" fill="#64748b">1 kg</text><text x="174" y="83" font-size="8" font-weight="700" fill="#0b2230" text-anchor="end">$3.10</text>
+      <circle cx="30" cy="108" r="10" fill="url(#apple)"/><text x="48" y="106" font-size="7.5" font-weight="700" fill="#0b2230">Red apples</text><text x="48" y="116" font-size="6.5" fill="#64748b">2 kg</text><text x="174" y="111" font-size="8" font-weight="700" fill="#0b2230" text-anchor="end">$4.80</text>
+      <path d="M16 124H174" stroke="#e2e8f0"/>
+      <text x="16" y="138" font-size="8" fill="#64748b">Total</text><text x="174" y="138" font-size="10" font-weight="800" fill="#0b2230" text-anchor="end">$18.90</text>
+      <rect x="16" y="146" width="158" height="16" rx="8" fill="#ff3d86"/><text x="95" y="157.5" font-size="8.5" font-weight="800" fill="#fff" text-anchor="middle">Checkout</text>
+    </g>
+  </g>
+</svg>

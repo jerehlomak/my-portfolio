@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="TrackIt SME finance dashboard with a revenue chart, invoice table and expense breakdown">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d3f0fc"/><stop offset="1" stop-color="#7fcdf0"/></linearGradient>
+    <linearGradient id="rev" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3ecf8e" stop-opacity=".4"/><stop offset="1" stop-color="#3ecf8e" stop-opacity="0"/></linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#0b2230" flood-opacity=".3"/></filter>
+    <clipPath id="win"><rect width="600" height="338" rx="16"/></clipPath>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="740" cy="40" r="140" fill="#fff" opacity=".35"/>
+  <circle cx="40" cy="430" r="150" fill="#5cc8f0" opacity=".4"/>
+
+  <g font-family="Inter,'Segoe UI',Arial,sans-serif">
+    <g transform="translate(40 48)" filter="url(#sh)"><rect width="600" height="338" rx="16" fill="#fff"/></g>
+    <g transform="translate(40 48)">
+      <g clip-path="url(#win)">
+        <rect width="600" height="338" fill="#f8fafc"/>
+        <rect width="600" height="26" fill="#f1f5f9"/>
+        <circle cx="16" cy="13" r="4" fill="#ff5f57"/><circle cx="30" cy="13" r="4" fill="#febc2e"/><circle cx="44" cy="13" r="4" fill="#28c840"/>
+        <rect x="200" y="6" width="200" height="14" rx="7" fill="#fff"/><text x="300" y="16" font-size="7" fill="#64748b" text-anchor="middle">app.trackit.co/overview</text>
+
+        <rect y="26" width="600" height="38" fill="#fff"/>
+        <rect x="18" y="38" width="14" height="14" rx="4" fill="#0b2230"/><text x="38" y="49" font-size="10" font-weight="800" fill="#0b2230">TrackIt</text>
+        <g font-size="8" fill="#64748b">
+          <text x="120" y="49" font-weight="700" fill="#0b2230">Overview</text><text x="176" y="49">Invoices</text><text x="224" y="49">Expenses</text><text x="278" y="49">Reports</text>
+        </g>
+        <rect x="120" y="60" width="38" height="2.5" rx="1.2" fill="#ff5c9d"/>
+        <rect x="486" y="36" width="96" height="20" rx="10" fill="#0b2230"/><text x="534" y="49" font-size="8" font-weight="700" fill="#fff" text-anchor="middle">+ New invoice</text>
+
+        <text x="22" y="86" font-size="8" fill="#64748b">Revenue · last 30 days</text>
+        <text x="22" y="106" font-size="19" font-weight="800" fill="#0b2230">$24,860</text>
+        <rect x="102" y="94" width="42" height="14" rx="7" fill="#d1fae5"/><text x="123" y="104" font-size="7" font-weight="700" fill="#047857" text-anchor="middle">+14.6%</text>
+        <g font-size="7" fill="#475569"><circle cx="232" cy="97" r="3.5" fill="#3ecf8e"/><text x="240" y="100">Revenue</text><circle cx="288" cy="97" r="3.5" fill="#ff5c9d"/><text x="296" y="100">Expenses</text></g>
+
+        <g stroke="#e2e8f0"><path d="M22 126H388"/><path d="M22 150H388"/><path d="M22 174H388"/></g>
+        <path d="M22 184L72 168 122 174 172 148 222 156 272 132 322 140 388 118V196H22Z" fill="url(#rev)"/>
+        <path d="M22 184L72 168 122 174 172 148 222 156 272 132 322 140 388 118" fill="none" stroke="#1fa971" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M22 190L72 184 122 186 172 172 222 176 272 166 322 170 388 160" fill="none" stroke="#ff5c9d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 0"/>
+        <circle cx="388" cy="118" r="4" fill="#fff" stroke="#1fa971" stroke-width="2.4"/>
+        <g font-size="6.5" fill="#94a3b8" text-anchor="middle"><text x="22" y="208">1 Nov</text><text x="122" y="208">8 Nov</text><text x="222" y="208">15 Nov</text><text x="322" y="208">22 Nov</text></g>
+
+        <rect x="404" y="78" width="178" height="136" rx="12" fill="#fff" stroke="#e2e8f0"/>
+        <text x="418" y="98" font-size="9" font-weight="700" fill="#0b2230">Cash position</text>
+        <text x="418" y="122" font-size="16" font-weight="800" fill="#0b2230">$61,240</text>
+        <g font-size="7" fill="#64748b"><text x="418" y="142">Receivable</text><text x="418" y="162">Payable</text><text x="418" y="182">Runway</text></g>
+        <g font-size="7.5" font-weight="700" fill="#0b2230" text-anchor="end"><text x="568" y="142">$12,430</text><text x="568" y="162">$7,915</text><text x="568" y="182">5.4 months</text></g>
+
+        <rect x="18" y="222" width="564" height="104" rx="12" fill="#fff" stroke="#e2e8f0"/>
+        <text x="32" y="240" font-size="9" font-weight="700" fill="#0b2230">Recent invoices</text>
+        <g font-size="6.5" fill="#94a3b8"><text x="32" y="254">CUSTOMER</text><text x="220" y="254">INVOICE</text><text x="340" y="254">AMOUNT</text><text x="470" y="254">STATUS</text></g>
+        <path d="M32 258H568" stroke="#e2e8f0"/>
+        <g font-size="8" fill="#0b2230">
+          <text x="32" y="272" font-weight="700">Acme Traders</text><text x="220" y="272" fill="#64748b">INV-1042</text><text x="340" y="272" font-weight="700">$1,200.00</text>
+          <text x="32" y="292" font-weight="700">Bright Foods Ltd</text><text x="220" y="292" fill="#64748b">INV-1043</text><text x="340" y="292" font-weight="700">$860.00</text>
+          <text x="32" y="312" font-weight="700">Kola Logistics</text><text x="220" y="312" fill="#64748b">INV-1044</text><text x="340" y="312" font-weight="700">$2,430.00</text>
+        </g>
+        <g font-size="6.5" font-weight="700" text-anchor="middle">
+          <rect x="470" y="263" width="40" height="12" rx="6" fill="#d1fae5"/><text x="490" y="271.5" fill="#047857">Paid</text>
+          <rect x="470" y="283" width="46" height="12" rx="6" fill="#fef3c7"/><text x="493" y="291.5" fill="#b45309">Pending</text>
+          <rect x="470" y="303" width="46" height="12" rx="6" fill="#fee2e2"/><text x="493" y="311.5" fill="#b91c1c">Overdue</text>
+        </g>
+      </g>
+    </g>
+
+    <g transform="translate(590 250)" filter="url(#sh)">
+      <rect width="186" height="150" rx="20" fill="#fff"/>
+      <text x="16" y="24" font-size="9.5" font-weight="800" fill="#0b2230">Expenses by category</text>
+      <g transform="translate(52 82)">
+        <circle r="30" fill="none" stroke="#e2e8f0" stroke-width="14"/>
+        <circle r="30" fill="none" stroke="#ff5c9d" stroke-width="14" stroke-dasharray="76 112.5" transform="rotate(-90)"/>
+        <circle r="30" fill="none" stroke="#ffd23f" stroke-width="14" stroke-dasharray="52 136.5" stroke-dashoffset="-76" transform="rotate(-90)"/>
+        <circle r="30" fill="none" stroke="#0b2230" stroke-width="14" stroke-dasharray="40 148.5" stroke-dashoffset="-128" transform="rotate(-90)"/>
+        <text y="3" font-size="8" font-weight="800" fill="#0b2230" text-anchor="middle">$9.4k</text>
+      </g>
+      <g font-size="7.5" fill="#475569">
+        <circle cx="108" cy="62" r="3.5" fill="#ff5c9d"/><text x="116" y="65">Payroll</text><text x="172" y="65" text-anchor="end" font-weight="700" fill="#0b2230">40%</text>
+        <circle cx="108" cy="84" r="3.5" fill="#ffd23f"/><text x="116" y="87">Stock</text><text x="172" y="87" text-anchor="end" font-weight="700" fill="#0b2230">28%</text>
+        <circle cx="108" cy="106" r="3.5" fill="#0b2230"/><text x="116" y="109">Rent</text><text x="172" y="109" text-anchor="end" font-weight="700" fill="#0b2230">21%</text>
+        <circle cx="108" cy="128" r="3.5" fill="#e2e8f0"/><text x="116" y="131">Other</text><text x="172" y="131" text-anchor="end" font-weight="700" fill="#0b2230">11%</text>
+      </g>
+    </g>
+  </g>
+</svg>

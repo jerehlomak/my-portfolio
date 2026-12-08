@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Orbit Culture music label website with a vinyl record hero, release cards and a now playing bar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2f3f"/><stop offset="1" stop-color="#050f15"/></linearGradient>
+    <radialGradient id="glow" cx=".75" cy=".4" r=".6"><stop offset="0" stop-color="#ff5c9d" stop-opacity=".45"/><stop offset="1" stop-color="#ff5c9d" stop-opacity="0"/></radialGradient>
+    <radialGradient id="vinyl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#1c3a49"/><stop offset=".55" stop-color="#08171f"/><stop offset="1" stop-color="#0d242f"/></radialGradient>
+    <linearGradient id="label" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5c9d"/><stop offset="1" stop-color="#ffd23f"/></linearGradient>
+    <linearGradient id="art1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5c9d"/><stop offset="1" stop-color="#7a3cff"/></linearGradient>
+    <linearGradient id="art2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd23f"/><stop offset="1" stop-color="#ff7a3d"/></linearGradient>
+    <linearGradient id="art3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5cc8f0"/><stop offset="1" stop-color="#3ecf8e"/></linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".5"/></filter>
+    <clipPath id="win"><rect width="640" height="340" rx="16"/></clipPath>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#glow)"/>
+  <g fill="#fff" opacity=".6"><circle cx="60" cy="50" r="2"/><circle cx="740" cy="60" r="2.5"/><circle cx="770" cy="260" r="2"/><circle cx="40" cy="300" r="2"/><circle cx="700" cy="420" r="2"/></g>
+
+  <g font-family="Inter,'Segoe UI',Arial,sans-serif">
+    <g transform="translate(80 44)" filter="url(#sh)"><rect width="640" height="340" rx="16" fill="#0b1c25"/></g>
+    <g transform="translate(80 44)">
+      <g clip-path="url(#win)">
+        <rect width="640" height="340" fill="#0b1c25"/>
+        <rect width="640" height="26" fill="#10262f"/>
+        <circle cx="16" cy="13" r="4" fill="#ff5f57"/><circle cx="30" cy="13" r="4" fill="#febc2e"/><circle cx="44" cy="13" r="4" fill="#28c840"/>
+        <rect x="220" y="6" width="200" height="14" rx="7" fill="#0b1c25"/><text x="320" y="16" font-size="7" fill="#7f97a3" text-anchor="middle">orbitculture.com</text>
+
+        <circle cx="500" cy="190" r="170" fill="#ff5c9d" opacity=".12"/>
+        <text x="30" y="56" font-size="11" font-weight="800" fill="#fff" letter-spacing="3">ORBIT CULTURE</text>
+        <g font-size="8" fill="#fff" opacity=".7"><text x="300" y="55">Artists</text><text x="346" y="55">Releases</text><text x="402" y="55">Tour</text><text x="438" y="55">Shop</text></g>
+        <rect x="516" y="42" width="94" height="20" rx="10" fill="#ff5c9d"/><text x="563" y="55" font-size="8" font-weight="800" fill="#0b2230" text-anchor="middle">Subscribe</text>
+
+        <text x="30" y="108" font-size="9" font-weight="700" fill="#ffd23f" letter-spacing="2">NEW ALBUM · OUT NOW</text>
+        <text x="30" y="148" font-size="38" font-weight="800" fill="#fff">SOUND</text>
+        <text x="30" y="186" font-size="38" font-weight="800" fill="#fff">IN <tspan fill="#ff5c9d">ORBIT</tspan></text>
+        <text x="30" y="208" font-size="8" fill="#fff" opacity=".65">The debut record from Nova Echo. Ten tracks recorded</text>
+        <text x="30" y="219" font-size="8" fill="#fff" opacity=".65">between Lagos and London.</text>
+        <rect x="30" y="232" width="86" height="24" rx="12" fill="#ffd23f"/><path d="M48 239l8 5-8 5z" fill="#0b2230"/><text x="86" y="248" font-size="9" font-weight="800" fill="#0b2230" text-anchor="middle">Listen now</text>
+        <rect x="124" y="232" width="84" height="24" rx="12" fill="none" stroke="#fff" stroke-opacity=".4"/><text x="166" y="248" font-size="9" font-weight="700" fill="#fff" text-anchor="middle">Tour dates</text>
+
+        <g transform="translate(450 168) scale(.86) translate(-450 -150)">
+        <ellipse cx="450" cy="150" rx="170" ry="52" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="1.5" transform="rotate(-16 450 150)"/>
+        <circle cx="450" cy="150" r="104" fill="url(#vinyl)"/>
+        <circle cx="450" cy="150" r="90" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="1.5"/><circle cx="450" cy="150" r="76" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="1.5"/><circle cx="450" cy="150" r="62" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="1.5"/>
+        <path d="M376 84A104 104 0 0 1 450 46" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="450" cy="150" r="36" fill="url(#label)"/><circle cx="450" cy="150" r="7" fill="#0b1c25"/>
+        <circle cx="344" cy="212" r="9" fill="#ffd23f"/><circle cx="556" cy="96" r="7" fill="#3ecf8e"/>
+        </g>
+
+        <g>
+          <rect x="30" y="268" width="62" height="62" rx="10" fill="url(#art1)"/><circle cx="61" cy="299" r="14" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
+          <text x="102" y="288" font-size="8.5" font-weight="800" fill="#fff">Gravity</text><text x="102" y="300" font-size="7" fill="#fff" opacity=".6">Nova Echo · Album</text><text x="102" y="326" font-size="7" fill="#ffd23f">2025</text>
+          <rect x="216" y="268" width="62" height="62" rx="10" fill="url(#art2)"/><path d="M232 312L247 284 262 312Z" fill="#0b2230" opacity=".75"/>
+          <text x="288" y="288" font-size="8.5" font-weight="800" fill="#fff">Solar Flare</text><text x="288" y="300" font-size="7" fill="#fff" opacity=".6">Kemi Rae · EP</text><text x="288" y="326" font-size="7" fill="#ffd23f">2025</text>
+          <rect x="402" y="268" width="62" height="62" rx="10" fill="url(#art3)"/><rect x="418" y="284" width="30" height="30" rx="15" fill="none" stroke="#0b2230" stroke-opacity=".7" stroke-width="3"/>
+          <text x="474" y="288" font-size="8.5" font-weight="800" fill="#fff">Low Tide</text><text x="474" y="300" font-size="7" fill="#fff" opacity=".6">Dusk Unit · Single</text><text x="474" y="326" font-size="7" fill="#ffd23f">2024</text>
+        </g>
+      </g>
+    </g>
+
+    <g transform="translate(486 376)" filter="url(#sh)">
+      <rect width="270" height="56" rx="28" fill="#ffffff" fill-opacity=".14" stroke="#fff" stroke-opacity=".25"/>
+      <rect x="1" y="1" width="268" height="54" rx="27" fill="#0b1c25" fill-opacity=".72"/>
+      <circle cx="28" cy="28" r="17" fill="#ff5c9d"/><path d="M23 20l13 8-13 8z" fill="#0b2230"/>
+      <text x="56" y="25" font-size="9.5" font-weight="800" fill="#fff">Gravity</text><text x="56" y="38" font-size="7.5" fill="#fff" opacity=".65">Nova Echo · Now playing</text>
+      <rect x="170" y="25" width="76" height="4" rx="2" fill="#fff" opacity=".25"/><rect x="170" y="25" width="38" height="4" rx="2" fill="#ffd23f"/>
+      <g fill="#ffd23f"><rect x="252" y="22" width="3" height="12" rx="1.5"/><rect x="258" y="18" width="3" height="20" rx="1.5"/></g>
+    </g>
+  </g>
+</svg>
