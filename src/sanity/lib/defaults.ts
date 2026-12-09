@@ -150,19 +150,19 @@ const tutorialBase = {
 };
 
 export const defaultTutorials: TutorialData[] = [
-  { slug: "tutorial-1", title: "[Tutorial title goes here]", category: "Salesforce", duration: "[XX] min", thumbTone: "ink", ...tutorialBase },
-  { slug: "tutorial-2", title: "[Tutorial title goes here]", category: "Apex", duration: "[XX] min", thumbTone: "pink", ...tutorialBase },
-  { slug: "tutorial-3", title: "[Tutorial title goes here]", category: "Web", duration: "[XX] min", thumbTone: "yellow", ...tutorialBase },
-  { slug: "tutorial-4", title: "[Tutorial title goes here]", category: "Career", duration: "[XX] min", thumbTone: "mint", ...tutorialBase },
-  { slug: "tutorial-5", title: "[Tutorial title goes here]", category: "Salesforce", duration: "[XX] min", thumbTone: "sky", ...tutorialBase },
-  { slug: "tutorial-6", title: "[Tutorial title goes here]", category: "Apex", duration: "[XX] min", thumbTone: "pink", ...tutorialBase },
+  { slug: "tutorial-1", title: "[Tutorial title goes here]", category: "Salesforce", duration: "[XX] min", thumbnail: { url: "/covers/tutorial-1.svg", alt: "Salesforce cloud with a flow of connected automation steps" }, thumbTone: "ink", ...tutorialBase },
+  { slug: "tutorial-2", title: "[Tutorial title goes here]", category: "Apex", duration: "[XX] min", thumbnail: { url: "/covers/tutorial-2.svg", alt: "Apex code editor with a passing test badge" }, thumbTone: "pink", ...tutorialBase },
+  { slug: "tutorial-3", title: "[Tutorial title goes here]", category: "Web", duration: "[XX] min", thumbnail: { url: "/covers/tutorial-3.svg", alt: "Browser window showing a responsive web page layout" }, thumbTone: "yellow", ...tutorialBase },
+  { slug: "tutorial-4", title: "[Tutorial title goes here]", category: "Career", duration: "[XX] min", thumbnail: { url: "/covers/tutorial-4.svg", alt: "Career growth steps leading up to a job offer" }, thumbTone: "mint", ...tutorialBase },
+  { slug: "tutorial-5", title: "[Tutorial title goes here]", category: "Salesforce", duration: "[XX] min", thumbnail: { url: "/covers/tutorial-5.svg", alt: "Salesforce dashboard with charts and key numbers" }, thumbTone: "sky", ...tutorialBase },
+  { slug: "tutorial-6", title: "[Tutorial title goes here]", category: "Apex", duration: "[XX] min", thumbnail: { url: "/covers/tutorial-6.svg", alt: "Terminal running Apex tests with all tests passing" }, thumbTone: "pink", ...tutorialBase },
 ];
 
 export const defaultBlogPosts: BlogPostData[] = [
-  { slug: "post-1", title: "[Post title goes here]", category: "[Category]", publishedAt: "2025-01-01", summary: "[Two-line summary of the post.]", coverTone: "ink", body: [] },
-  { slug: "post-2", title: "[Post title goes here]", category: "[Category]", publishedAt: "2025-01-02", summary: "[Two-line summary of the post.]", coverTone: "pink", body: [] },
-  { slug: "post-3", title: "[Post title goes here]", category: "[Category]", publishedAt: "2025-01-03", summary: "[Two-line summary of the post.]", coverTone: "yellow", body: [] },
-  { slug: "post-4", title: "[Post title goes here]", category: "[Category]", publishedAt: "2025-01-04", summary: "[Two-line summary of the post.]", coverTone: "mint", body: [] },
+  { slug: "post-1", title: "[Post title goes here]", category: "[Category]", publishedAt: "2025-01-01", summary: "[Two-line summary of the post.]", coverTone: "ink", coverImage: { url: "/covers/post-1.svg", alt: "Step-by-step guide checklist" }, body: [] },
+  { slug: "post-2", title: "[Post title goes here]", category: "[Category]", publishedAt: "2025-01-02", summary: "[Two-line summary of the post.]", coverTone: "pink", coverImage: { url: "/covers/post-2.svg", alt: "Cheatsheet cards with short code snippets" }, body: [] },
+  { slug: "post-3", title: "[Post title goes here]", category: "[Category]", publishedAt: "2025-01-03", summary: "[Two-line summary of the post.]", coverTone: "yellow", coverImage: { url: "/covers/post-3.svg", alt: "Laptop with a code editor and a coffee cup" }, body: [] },
+  { slug: "post-4", title: "[Post title goes here]", category: "[Category]", publishedAt: "2025-01-04", summary: "[Two-line summary of the post.]", coverTone: "mint", coverImage: { url: "/covers/post-4.svg", alt: "Roadmap with milestones along a winding path" }, body: [] },
 ];
 
 export const defaultHomePage: HomePageData = {
@@ -247,6 +247,7 @@ public with sharing class LoanScreening {
     tutorials: defaultTutorials.slice(0, 3),
   },
   training: {
+    image: { url: "/covers/training.svg", alt: "Instructor teaching a class with code on a screen" },
     tag: "Developer training",
     heading: "Learn to build,\nthen get hired.",
     body: "My training program has placed multiple developers into the industry. Learn the way I teach: real projects, clear steps, honest feedback.",
@@ -254,6 +255,7 @@ public with sharing class LoanScreening {
     buttonHref: "/courses",
   },
   newsletter: {
+    image: { url: "/covers/newsletter.svg", alt: "Envelope with sparkles" },
     heading: "Want me in your inbox?",
     body: "New tutorials, project write-ups and training dates. Once a week, only when there's something to share.",
     placeholder: "you@email.com",
@@ -270,6 +272,7 @@ export const defaultAboutPage: AboutPageData = {
   heading: "Developer,\nfounder, teacher.",
   intro:
     "I'm Jereh Lomak, a Salesforce Certified Platform Administrator and full-stack developer. I founded Trust Trio Communications and run a training program that has placed multiple developers into the industry. [YOUR STORY IN TWO OR THREE SENTENCES]",
+  portrait: { url: "/covers/about-portrait.svg", alt: "Illustrated developer workspace with a laptop, plant and coffee" },
   workTitle: "What I've worked on",
   workAreas: [
     { sector: "Fintech", projects: "LivingSpring MFB" },
@@ -349,6 +352,7 @@ export const defaultCoursesPage: CoursesPageData = {
   filterLabel: "Filter by topic",
   categories: ["All", "Salesforce", "Apex", "Web", "Career"],
   featured: {
+    image: { url: "/covers/featured-course.svg", alt: "Course card with a play button and lesson list" },
     meta: "Featured · [XX] lessons",
     title: "[Course title goes here]",
     buttonLabel: "Start the course",

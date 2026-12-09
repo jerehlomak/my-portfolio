@@ -70,9 +70,21 @@ async function convert(value: unknown): Promise<Json> {
   return (value ?? null) as Json;
 }
 
+/** Dotted paths of every image in a document, e.g. "training.image". */
+function imagePaths(value: Json, prefix = ""): Record<string, Json> {
+  if (typeof value !== "object" || value === null || Array.isArray(value)) return {};
+  if (value._type === "image") return { [prefix]: value };
+  return Object.assign({}, ...Object.entries(value).map(([k, v]) => imagePaths(v, prefix ? `${prefix}.${k}` : k)));
+}
+
 async function save(doc: { _id: string; _type: string } & Record<string, Json>) {
   if (force) await client.createOrReplace(doc);
-  else await client.createIfNotExists(doc);
+  else {
+    await client.createIfNotExists(doc);
+    // Existing documents keep their text; only images that are still empty get filled in.
+    const images = imagePaths(doc);
+    if (Object.keys(images).length) await client.patch(doc._id).setIfMissing(images).commit();
+  }
   console.log(`  ${force ? "wrote" : "ensured"} ${doc._type} ${doc._id}`);
 }
 
@@ -94,8 +106,8 @@ async function main() {
   }
 
   for (const post of defaults.defaultBlogPosts) {
-    const { slug, title, category, publishedAt, summary, coverTone } = post;
-    const body = (await convert({ title, category, publishedAt, summary, coverTone })) as Record<string, Json>;
+    const { slug, title, category, publishedAt, summary, coverTone, coverImage } = post;
+    const body = (await convert({ title, category, publishedAt, summary, coverTone, coverImage })) as Record<string, Json>;
     await save({ _id: `blogPost-${slug}`, _type: "blogPost", ...body, slug: { _type: "slug", current: slug } });
   }
 
